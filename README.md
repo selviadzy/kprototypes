@@ -1,1 +1,1 @@
-# kmodes
+# kprototypes
